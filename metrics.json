@@ -1,0 +1,21 @@
+{
+  "name": "golang/go",
+  "upstream": "https://github.com/golang/go.git",
+  "branch": "master",
+  "updated_utc": "2027-01-02T12:18:21Z",
+  "commit_count": 69678,
+  "commits_ported_this_run": 0,
+  "sha1_tip": "371ba8d4f3f1af045923d00f53984f48568b7818",
+  "sha256_tip": "6d8e03dbf7421d2200e6dfe710b50d884a5cb926219bfc5b500babc906762c0c",
+  "blake3_tip": "pnh5fd6mdj9dzpr8jb0sene15y8mw369pcvmtsjkx1ce73fbtbjh",
+  "fetch_s": 0.187,
+  "bridge_s": 0.124,
+  "verify_s": 32.401,
+  "parity_verified": true,
+  "index_fetch_verified": true,
+  "bundle": {
+    "file": "go-sha256.bundle",
+    "bytes": 282577074,
+    "sha256": "77bcf1b44eee4d77a0267d6c6775feb43249978308441a560dbd37bbdf04445b"
+  }
+}
